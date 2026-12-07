@@ -1,0 +1,18 @@
+# Dart / Flutter workspace build artifacts
+.dart_tool/
+.packages
+build/
+**/build/
+**/.dart_tool/
+**/*.g.dart
+**/*.freezed.dart
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
+
+# Local sync test artifacts
+PeterSync/

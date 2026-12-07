@@ -1,0 +1,11 @@
+name: peter_os_workspace
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+workspace:
+  - app
+  - packages/core_contracts
+  - packages/core_sync
+  - packages/feature_health
