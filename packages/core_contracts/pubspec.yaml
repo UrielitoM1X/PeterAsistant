@@ -1,0 +1,13 @@
+name: core_contracts
+description: Shared interfaces, HLC clock, sync envelopes, and internal domain event bus.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.6.0
+
+resolution: workspace
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
