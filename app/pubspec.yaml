@@ -1,0 +1,31 @@
+name: peter_os
+description: Personal Local-First Operating System (Modular Monolith Shell).
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.2
+
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  core_contracts:
+    path: ../packages/core_contracts
+  core_sync:
+    path: ../packages/core_sync
+  feature_health:
+    path: ../packages/feature_health
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
